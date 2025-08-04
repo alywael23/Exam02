@@ -7,6 +7,7 @@ namespace ExamSystem
     {
         static void Main(string[] args)
         {
+            //Exam02
             Subject subject = new Subject();
 
             Console.Write("Enter Exam Type (1 for Final, 2 for Practical): ");
